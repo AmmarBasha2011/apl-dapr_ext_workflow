@@ -1,20 +1,20 @@
 {
-  "name": "dapr_ext_workflow",
-  "package": "dapr-ext-workflow",
-  "version": "1.0.0",
-  "title": "مكتبة dapr_ext_workflow — مكتبة dapr للغة APL للغة APL",
-  "description": "مكتبة dapr للغة APL. كلمات عربية للغة APL تلف حزمة dapr.",
-  "entry": "dapr_ext_workflow_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dapr-ext-workflow"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dapr_ext_workflow"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dapr_ext_workflow"
+ "name": "dapr_ext_workflow",
+ "package": "dapr-ext-workflow",
+ "version": "1.0.0",
+ "title": "مكتبة dapr_ext_workflow للغة APL",
+ "description": "مكتبة dapr للغة APL. كلمات عربية للغة APL تلف حزمة dapr.",
+ "entry": "dapr_ext_workflow_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dapr-ext-workflow"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dapr_ext_workflow"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dapr_ext_workflow"
 }
