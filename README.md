@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة dapr_ext_workflow للغة APL
 
 مكتبة dapr للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dapr`.
